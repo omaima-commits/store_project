@@ -1,0 +1,52 @@
+[
+  {
+    "categoryId": 1,
+    "name": "Electronics",
+    "products": []
+  },
+  {
+    "categoryId": 2,
+    "name": "Fashion",
+    "products": []
+  },
+  {
+    "categoryId": 3,
+    "name": "Home & Kitchen",
+    "products": []
+  },
+  {
+    "categoryId": 4,
+    "name": "Books",
+    "products": []
+  },
+  {
+    "categoryId": 5,
+    "name": "Beauty",
+    "products": []
+  },
+  {
+    "categoryId": 6,
+    "name": "Sports",
+    "products": []
+  },
+  {
+    "categoryId": 7,
+    "name": "Toys",
+    "products": []
+  },
+  {
+    "categoryId": 8,
+    "name": "Automotive",
+    "products": []
+  },
+  {
+    "categoryId": 9,
+    "name": "Garden",
+    "products": []
+  },
+  {
+    "categoryId": 10,
+    "name": "Office",
+    "products": []
+  }
+]
